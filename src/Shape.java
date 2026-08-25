@@ -1,6 +1,6 @@
 public class Shape {
-    private String color;
-    private boolean filled;
+    private String color = "Green";
+    private boolean filled = true;
 
 
     public Shape() {}

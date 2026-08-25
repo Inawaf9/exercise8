@@ -38,11 +38,11 @@ public class Main {
             circle4.setRadius(11.0);
             circle5.setRadius(6.8);
 
-            rectangle1.setHeight(5);
+            rectangle1.setLength(5);
             rectangle2.setWidth(4);
-            rectangle3.setHeight(9);
+            rectangle3.setLength(9);
             rectangle4.setWidth(7);
-            rectangle5.setHeight(12);
+            rectangle5.setLength(12);
 
             square1.setWidth(9);
             square2.setWidth(6);

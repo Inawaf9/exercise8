@@ -1,32 +1,29 @@
 public class Square extends Rectangle{
-
     public Square(){}
-    public Square(double width){
-        super(width);
+    public Square(double side){
+        super(side, side);
     }
-    public Square(String color, boolean filled, double width){
-        super(color, filled, width);
+    public Square(String color, boolean filled, double side){
+        super(color, filled, side, side);
     }
-
+    public void setSide(double side) {
+        super.setWidth(side);
+        super.setLength(side);
+    }
     @Override
     public void setWidth(double width) {
-        if(width < 0) throw new IllegalArgumentException("Width must be positive number.");
-        super.setWidth(width);
+        this.setSide(width);
     }
 
     @Override
-    public double getWidth() {
+    public void setLength(double length) {
+        this.setSide(length);
+    }
+
+    public double getSide() {
         return super.getWidth();
     }
 
-    @Override
-    public double getArea() {
-        return getWidth() * getWidth();
-    }
-    @Override
-    public double getPerimeter() {
-        return getWidth() * 4;
-    }
 
     @Override
     public String toString() {
@@ -34,7 +31,7 @@ public class Square extends Rectangle{
                 "\n        Square info " +
                 "\n color: " + getColor() +
                 "\n is Filled: " + isFilled() +
-                "\n Width: " + getWidth() +
+                "\n Side: " + getWidth() +
                 "\n Area: " + getArea() +
                 "\n Perimeter: " + getPerimeter() +
                 "\n==========================";
